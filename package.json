@@ -1,0 +1,15 @@
+{
+  "name": "microservices",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "for dir in ./*/; do if [ -f \"$dir/package.json\" ]; then echo \"Installing deps in $dir...\" && cd \"$dir\" && pnpm install && cd ..; fi; done",
+    "start:user_service": "cd user_service && printf \"[USER] \" && pnpm start",
+    "start:order_service": "cd order_service && printf \"[ORDER] \" && pnpm start",
+    "start:all": "printf \"Starting services...\n\" && pnpm start:user_service & pnpm start:order_service & wait"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
