@@ -1,0 +1,171 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "orderDate": "2025-09-12T10:22:00Z",
+    "status": "delivered",
+    "totalAmount": 89.9,
+    "items": [
+      { "productId": 101, "name": "T-shirt coton", "quantity": 2, "price": 19.95 },
+      { "productId": 205, "name": "Jean slim", "quantity": 1, "price": 49.99 }
+    ]
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "orderDate": "2025-10-21T15:30:00Z",
+    "status": "processing",
+    "totalAmount": 129.0,
+    "items": [{ "productId": 301, "name": "Sneakers blanches", "quantity": 1, "price": 129.0 }]
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "orderDate": "2025-07-15T09:10:00Z",
+    "status": "delivered",
+    "totalAmount": 59.99,
+    "items": [{ "productId": 110, "name": "Robe d’été", "quantity": 1, "price": 59.99 }]
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "orderDate": "2025-09-10T11:42:00Z",
+    "status": "delivered",
+    "totalAmount": 179.0,
+    "items": [{ "productId": 502, "name": "Montre analogique", "quantity": 1, "price": 179.0 }]
+  },
+  {
+    "id": 5,
+    "userId": 4,
+    "orderDate": "2025-10-25T09:00:00Z",
+    "status": "shipped",
+    "totalAmount": 249.9,
+    "items": [{ "productId": 601, "name": "Sac en cuir", "quantity": 1, "price": 249.9 }]
+  },
+  {
+    "id": 6,
+    "userId": 4,
+    "orderDate": "2025-08-05T14:50:00Z",
+    "status": "delivered",
+    "totalAmount": 89.0,
+    "items": [{ "productId": 405, "name": "Pantalon lin", "quantity": 1, "price": 89.0 }]
+  },
+  {
+    "id": 7,
+    "userId": 5,
+    "orderDate": "2025-10-10T17:25:00Z",
+    "status": "delivered",
+    "totalAmount": 320.5,
+    "items": [
+      { "productId": 701, "name": "Chaussures de ville", "quantity": 1, "price": 120.5 },
+      { "productId": 712, "name": "Chemise bleue", "quantity": 2, "price": 100.0 }
+    ]
+  },
+  {
+    "id": 8,
+    "userId": 5,
+    "orderDate": "2025-06-30T11:00:00Z",
+    "status": "cancelled",
+    "totalAmount": 59.9,
+    "items": [{ "productId": 220, "name": "Ceinture cuir", "quantity": 1, "price": 59.9 }]
+  },
+  {
+    "id": 9,
+    "userId": 6,
+    "orderDate": "2025-09-12T16:40:00Z",
+    "status": "delivered",
+    "totalAmount": 210.0,
+    "items": [{ "productId": 812, "name": "Pull laine", "quantity": 2, "price": 105.0 }]
+  },
+  {
+    "id": 10,
+    "userId": 6,
+    "orderDate": "2025-10-27T13:00:00Z",
+    "status": "processing",
+    "totalAmount": 349.9,
+    "items": [{ "productId": 950, "name": "Manteau d’hiver", "quantity": 1, "price": 349.9 }]
+  },
+  {
+    "id": 11,
+    "userId": 6,
+    "orderDate": "2025-08-15T19:25:00Z",
+    "status": "delivered",
+    "totalAmount": 49.9,
+    "items": [{ "productId": 333, "name": "Écharpe coton", "quantity": 1, "price": 49.9 }]
+  },
+  {
+    "id": 12,
+    "userId": 7,
+    "orderDate": "2025-07-15T09:48:00Z",
+    "status": "delivered",
+    "totalAmount": 109.9,
+    "items": [{ "productId": 402, "name": "Casque audio", "quantity": 1, "price": 109.9 }]
+  },
+  {
+    "id": 13,
+    "userId": 8,
+    "orderDate": "2025-10-26T10:15:00Z",
+    "status": "processing",
+    "totalAmount": 459.0,
+    "items": [{ "productId": 560, "name": "Tablette 10''", "quantity": 1, "price": 459.0 }]
+  },
+  {
+    "id": 14,
+    "userId": 8,
+    "orderDate": "2025-08-22T12:20:00Z",
+    "status": "delivered",
+    "totalAmount": 89.0,
+    "items": [{ "productId": 211, "name": "Clavier Bluetooth", "quantity": 1, "price": 89.0 }]
+  },
+  {
+    "id": 15,
+    "userId": 8,
+    "orderDate": "2025-07-02T09:00:00Z",
+    "status": "delivered",
+    "totalAmount": 35.9,
+    "items": [{ "productId": 410, "name": "Câble USB-C", "quantity": 2, "price": 17.95 }]
+  },
+  {
+    "id": 16,
+    "userId": 10,
+    "orderDate": "2025-10-17T14:12:00Z",
+    "status": "delivered",
+    "totalAmount": 199.0,
+    "items": [{ "productId": 901, "name": "Parfum floral 100ml", "quantity": 1, "price": 199.0 }]
+  },
+  {
+    "id": 17,
+    "userId": 10,
+    "orderDate": "2025-05-03T10:22:00Z",
+    "status": "delivered",
+    "totalAmount": 79.9,
+    "items": [{ "productId": 214, "name": "Bougie parfumée", "quantity": 2, "price": 39.95 }]
+  },
+  {
+    "id": 18,
+    "userId": 1,
+    "orderDate": "2025-05-15T09:45:00Z",
+    "status": "delivered",
+    "totalAmount": 59.0,
+    "items": [
+      { "productId": 120, "name": "Casquette coton", "quantity": 1, "price": 29.5 },
+      { "productId": 121, "name": "Tote bag", "quantity": 1, "price": 29.5 }
+    ]
+  },
+  {
+    "id": 19,
+    "userId": 4,
+    "orderDate": "2025-03-11T12:15:00Z",
+    "status": "cancelled",
+    "totalAmount": 29.99,
+    "items": [{ "productId": 320, "name": "Chaussettes x3", "quantity": 1, "price": 29.99 }]
+  },
+  {
+    "id": 20,
+    "userId": 9,
+    "orderDate": "2025-09-22T08:55:00Z",
+    "status": "delivered",
+    "totalAmount": 95.99,
+    "items": [{ "productId": 777, "name": "Sweat à capuche", "quantity": 1, "price": 95.99 }]
+  }
+]
