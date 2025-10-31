@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "firstName": "Lucas",
+    "lastName": "Moreau",
+    "email": "lucas.moreau@example.test",
+    "createdAt": "2025-03-12T09:24:00Z",
+    "phone": "+33 6 23 45 67 89",
+    "address": {
+      "street": "12 Rue des Lilas",
+      "postalCode": "75011",
+      "city": "Paris",
+      "country": "France"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Emma",
+    "lastName": "Dufour",
+    "email": "emma.dufour@example.test",
+    "createdAt": "2024-11-05T14:10:00Z",
+    "phone": "+33 7 51 92 34 12",
+    "address": {
+      "street": "48 Avenue des Frères Lumière",
+      "postalCode": "69008",
+      "city": "Lyon",
+      "country": "France"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Antoine",
+    "lastName": "Girard",
+    "email": "antoine.girard@example.test",
+    "createdAt": "2025-01-20T07:45:00Z",
+    "phone": "+33 6 40 27 91 05",
+    "address": {
+      "street": "5 Rue de la Loire",
+      "postalCode": "44000",
+      "city": "Nantes",
+      "country": "France"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Sofia",
+    "lastName": "Nguyen",
+    "email": "sofia.nguyen@example.test",
+    "createdAt": "2024-07-30T18:00:00Z",
+    "phone": "+33 7 66 41 83 27",
+    "address": {
+      "street": "9 Boulevard de la République",
+      "postalCode": "13002",
+      "city": "Marseille",
+      "country": "France"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Marc",
+    "lastName": "Leroy",
+    "email": "marc.leroy@example.test",
+    "createdAt": "2025-06-02T11:33:00Z",
+    "phone": "+33 6 58 72 44 19",
+    "address": {
+      "street": "21 Rue du Capitole",
+      "postalCode": "31000",
+      "city": "Toulouse",
+      "country": "France"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Clara",
+    "lastName": "Petit",
+    "email": "clara.petit@example.test",
+    "createdAt": "2024-12-15T22:05:00Z",
+    "phone": "+33 7 80 13 56 45",
+    "address": {
+      "street": "14 Rue du Faubourg Saint-Pierre",
+      "postalCode": "33000",
+      "city": "Bordeaux",
+      "country": "France"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Youssef",
+    "lastName": "Kebir",
+    "email": "youssef.kebir@example.test",
+    "createdAt": "2025-02-01T10:00:00Z",
+    "phone": "+33 6 35 91 28 64",
+    "address": {
+      "street": "8 Rue Barla",
+      "postalCode": "06300",
+      "city": "Nice",
+      "country": "France"
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Léa",
+    "lastName": "Martinez",
+    "email": "lea.martinez@example.test",
+    "createdAt": "2024-05-18T08:12:00Z",
+    "phone": "+33 7 43 82 09 55",
+    "address": {
+      "street": "27 Quai des Bateliers",
+      "postalCode": "67000",
+      "city": "Strasbourg",
+      "country": "France"
+    }
+  },
+  {
+    "id": 9,
+    "firstName": "Théo",
+    "lastName": "Roux",
+    "email": "theo.roux@example.test",
+    "createdAt": "2025-08-09T16:50:00Z",
+    "phone": "+33 6 21 10 54 37",
+    "address": {
+      "street": "3 Rue Lesdiguières",
+      "postalCode": "38000",
+      "city": "Grenoble",
+      "country": "France"
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Maya",
+    "lastName": "Blanc",
+    "email": "maya.blanc@example.test",
+    "createdAt": "2024-09-27T12:40:00Z",
+    "phone": "+33 7 59 47 82 33",
+    "address": {
+      "street": "18 Rue Nationale",
+      "postalCode": "59000",
+      "city": "Lille",
+      "country": "France"
+    }
+  }
+]
