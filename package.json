@@ -5,9 +5,10 @@
   "main": "index.js",
   "scripts": {
     "install:all": "for dir in ./*/; do if [ -f \"$dir/package.json\" ]; then echo \"Installing deps in $dir...\" && cd \"$dir\" && pnpm install && cd ..; fi; done",
+    "start:api_gateway": "cd api_gateway && printf \"[API] \" && pnpm start",
     "start:user_service": "cd user_service && printf \"[USER] \" && pnpm start",
     "start:order_service": "cd order_service && printf \"[ORDER] \" && pnpm start",
-    "start:all": "printf \"Starting services...\n\" && pnpm start:user_service & pnpm start:order_service & wait"
+    "start:all": "printf \"Starting services...\n\" && pnpm start:user_service & pnpm start:order_service & pnpm start:api_gateway & wait"
   },
   "keywords": [],
   "author": "",
