@@ -1,0 +1,33 @@
+services:
+  api_gateway:
+    container_name: api_gateway
+    build:
+      context: .
+      dockerfile: ./api_gateway/Dockerfile
+    ports:
+      - "5052:5002"
+    volumes:
+      - ./api_gateway:/app
+    depends_on:
+      - user_service
+      - order_service
+
+  order_service:
+    container_name: order_service
+    build:
+      context: .
+      dockerfile: ./order_service/Dockerfile
+    ports:
+      - "5051:5001"
+    volumes:
+      - ./order_service:/app
+
+  user_service:
+    container_name: user_service
+    build:
+      context: .
+      dockerfile: ./user_service/Dockerfile
+    ports:
+      - "5050:5000"
+    volumes:
+      - ./user_service:/app
