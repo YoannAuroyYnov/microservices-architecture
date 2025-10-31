@@ -11,7 +11,7 @@ A modern microservices application built with Node.js and Express, featuring an 
 - [Running the Application](#running-the-application)
 - [API Documentation](#api-documentation)
 - [Project Structure](#project-structure)
-- [Development Guidelines](#development-guidelines)
+- [Docker Support](#-docker-support)
 
 ## 🏗️ Architecture Overview
 
